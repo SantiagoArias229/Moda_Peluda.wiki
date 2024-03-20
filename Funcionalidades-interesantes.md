@@ -1,4 +1,4 @@
-# Funcionalidades Interesantes de Nuestro Proyecto E-commerce
+# Funcionalidades Interesantes de Nuestro Proyecto Moda Peluda
 
 ## 🛒 Búsqueda por Categoría
 
