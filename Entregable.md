@@ -32,7 +32,8 @@ Url: [Diagrama de Clases Petshop](https://viewer.diagrams.net/?tags=%7B%7D&highl
 
 Este diagrama de componentes representa la arquitectura de nuestro proyecto de manera supremamente detallada esta desarrollado de una manera grafica y fácil de entender.
 
-Url: [Diagrama de Arquitectura MVT ](https://drive.google.com/file/d/1paNovCIIwqs-d99wDUTQ3rCKmri_jMJR/view?usp=sharing)
+Url: [Diagrama de Arquitectura MVT ](https://drive.google.com/file/d/1paNovCIIwqs-d99wDUTQ3rCKmri_jMJR/view?usp=sharing
+)
 
 Aquí el diagrama de como es la GCP y su relación con el proyecto desplegado:
 
