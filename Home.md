@@ -2,7 +2,8 @@
 
 ## Navegación
 
-1. [El Entregable](https://github.com/SantiagoArias229/Moda_Peluda/wiki/Entregable)
+1. [El Entregable (1 entrega)](https://github.com/SantiagoArias229/Moda_Peluda/wiki/Entregable)
+2. [El Entregable (2 entrega)](https://github.com/SantiagoArias229/Moda_Peluda/wiki/Entregable-Segunda-Parte) 
 2. [Funcionalidades Interesantes](https://github.com/SantiagoArias229/Moda_Peluda/wiki/Funcionalidades-interesantes)
 3. [Guía de Estilo de Programación](https://github.com/SantiagoArias229/Moda_Peluda/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
 4. [Pantallazos del Proyecto](https://github.com/SantiagoArias229/Moda_Peluda/wiki/Pantallazos)
