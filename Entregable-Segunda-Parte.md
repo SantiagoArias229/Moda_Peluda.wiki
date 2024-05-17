@@ -9,7 +9,9 @@ En la imagen, se puede visualizar que todos los requisitos no funcionales (de us
 
 Este diagrama de clases representa la evolución de nuestro proyecto, reflejando nuestra filosofía de intervenirlo lo mínimo indispensable. Somos plenamente conscientes de que cambios significativos pueden diluir su esencia universal. Sin embargo, al adoptar Django como nuestro framework, nos vimos en la necesidad de reorganizar las relaciones entre clases para alinearlas con las mejores prácticas y requisitos específicos de Django. Esta adaptación fue cuidadosamente planificada para preservar la integridad y los principios fundamentales de nuestro diseño, garantizando al mismo tiempo la compatibilidad y eficacia dentro del ecosistema Django.
 
-![Untitled Diagram](https://github.com/SantiagoArias229/Moda_Peluda/assets/76192117/7c9333d0-224e-471d-aaca-52c03efe4376)
+![hhhUntitled Diagram](https://github.com/SantiagoArias229/Moda_Peluda/assets/76192117/e68cea2a-ab56-4adc-b6ce-7d23f73d0faf)
+
+
 
 Url: [Diagrama de Clases Petshop](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Petshop%20class%20diagram.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1PCSnnBX3H5GSR2UuLLM3XnB3iDtRr-iY%26export%3Ddownload)
 
